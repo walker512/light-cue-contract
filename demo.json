@@ -1,0 +1,15 @@
+{
+ "schema":"light-cue-contract/v1",
+ "length_ms":10000,
+ "total_budget":9,
+ "screens":[
+  {"id":"west-wall","budget":6,"available":[[0,5000],[6000,10000]]},
+  {"id":"east-wall","budget":6,"available":[[0,10000]]}
+ ],
+ "assets":[{"id":"open-card","duration_ms":7000},{"id":"small-overlay","duration_ms":2000}],
+ "cues":[
+  {"id":"welcome","screen":"west-wall","layer":"main","asset":"open-card","in_ms":0,"start_ms":1000,"end_ms":4000,"cost":4},
+  {"id":"welcome-east","screen":"east-wall","layer":"main","asset":"open-card","in_ms":0,"start_ms":1000,"end_ms":4000,"cost":4},
+  {"id":"late-banner","screen":"west-wall","layer":"main","asset":"small-overlay","in_ms":0,"start_ms":6500,"end_ms":8000,"cost":3}
+ ]
+}
